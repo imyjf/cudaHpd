@@ -1,0 +1,25 @@
+# Build directories
+cmake-build-debug/
+cmake-build-release/
+build/
+out/
+
+# CUDA temporary files
+*.ptx
+*.cubin
+*.fatbin
+
+# Compiled binaries
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.lib
+
+# VSCode settings
+.vscode/
+
+# CLion / JetBrains
+.idea/
